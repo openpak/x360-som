@@ -154,7 +154,7 @@ func (s *Server) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 		data = s.Manifest
 	case len(parts) == 3 && parts[0] == "files":
 		for _, f := range s.Files {
-			if strings.EqualFold(parts[1], URLID(f.ID)) && parts[2] == f.Name {
+			if strings.EqualFold(parts[1], URLID(f.ID)) && strings.EqualFold(parts[2], f.Name) {
 				data = f.Data
 			}
 		}

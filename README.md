@@ -6,7 +6,7 @@ after sign-in.
 | | |
 | --- | --- |
 | Network | Xbox 360 |
-| Role | `system.online.manifest` plus the dash modules it lists (`Dash.Social.lex`) |
+| Role | `system.online.manifest` plus the dash modules it lists (`Dash.MP.ContentExplorer.lex`, `Dash.Social.lex`) |
 | Depends on | Nothing (standard library only) |
 | Image | `ghcr.io/openpak/x360-som` |
 | Used by | XAM, over plain HTTP from `UpdateUriRoot1` (no security gateway) |

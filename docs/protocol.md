@@ -46,5 +46,6 @@ answered with the current manifest and logged as a mismatch.
 
 ## Modules
 
-`*.lex` and `*.xex` files in `X360_SOM_MODULES`. `Dash.Social.lex` is a Lua 5.1 big-endian chunk built by
-`modules/build.sh` from `Dash.Social.lua`; the dash VM calls its globals `SetAppConfig`, `Main`, `BackgroundApp`.
+`*.lex` and `*.xex` files in `X360_SOM_MODULES`. Modules are Lua 5.1 big-endian chunks built by
+`modules/build.sh` from `*.lua` (`Dash.MP.ContentExplorer.lua`, `Dash.Social.lua`); the dash VM calls their
+`_G` globals `SetAppConfig`, `Main`, and `BackgroundApp`.
